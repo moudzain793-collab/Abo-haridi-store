@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر هدومي</title>
+<style>
+/* === RESET CSS === */
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { background-color:#f9f9f9; color:#333; line-height:1.6; }
+a { text-decoration:none; color:inherit; }
+
+/* === HEADER === */
+header {
+  background-color:#1a1a1a; color:white; padding:20px 0;
+  text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+header h1 { font-size:2rem; }
+
+/* === NAV BAR === */
+nav {
+  margin-top:10px;
+}
+nav a {
+  display:inline-block; margin:0 15px; padding:5px 10px;
+  color:white; font-weight:bold; transition:0.3s;
+}
+nav a:hover { background-color:#ff6600; border-radius:5px; }
+
+/* === MAIN PRODUCTS === */
+main { padding:40px 20px; display:flex; flex-wrap:wrap; justify-content:center; gap:30px; }
+
+.product {
+  background:white; border-radius:10px; overflow:hidden;
+  width:250px; box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.3s; text-align:center;
+}
+.product:hover { transform:translateY(-5px); box-shadow:0 8px 20px rgba(0,0,0,0.2); }
+
+.product img { width:100%; height:250px; object-fit:cover; }
+.product h2 { font-size:1.2rem; margin:10px 0; }
+.product p { color:#555; margin-bottom:10px; }
+.product button {
+  background-color:#ff6600; color:white; border:none; padding:10px 20px;
+  margin-bottom:15px; cursor:pointer; border-radius:5px; font-weight:bold;
+  transition:0.3s;
+}
+.product button:hover { background-color:#e65c00; }
+
+/* === FOOTER === */
+footer {
+  background:#1a1a1a; color:white; text-align:center; padding:15px 0; margin-top:40px;
+  font-size:0.9rem;
+}
+
+/* === RESPONSIVE === */
+@media (max-width:600px){
+  main { flex-direction:column; align-items:center; }
+  .product { width:90%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>متجر هدومي 👕</h1>
+  <nav>
+    <a href="#products">المنتجات</a>
+    <a href="#contact">اتصل بنا</a>
+  </nav>
+</header>
+
+<main id="products">
+  <div class="product">
+    <img src="https://via.placeholder.com/250x250.png?text=قميص+أبيض" alt="قميص أبيض">
+    <h2>قميص أبيض</h2>
+    <p>السعر: 250 جنيه</p>
+    <button onclick="order('قميص أبيض')">اطلب الآن</button>
+  </div>
+
+  <div class="product">
+    <img src="https://via.placeholder.com/250x250.png?text=تيشيرت+أسود" alt="تيشيرت أسود">
+    <h2>تيشيرت أسود</h2>
+    <p>السعر: 180 جنيه</p>
+    <button onclick="order('تيشيرت أسود')">اطلب الآن</button>
+  </div>
+
+  <div class="product">
+    <img src="https://via.placeholder.com/250x250.png?text=هودي+رمادي" alt="هودي رمادي">
+    <h2>هودي رمادي</h2>
+    <p>السعر: 400 جنيه</p>
+    <button onclick="order('هودي رمادي')">اطلب الآن</button>
+  </div>
+</main>
+
+<footer id="contact">
+  جميع الحقوق محفوظة © 2026 متجر هدومي
+</footer>
+
+<script>
+function order(product){
+  alert("تم اختيار "+product+" للطلب 🚀");
+}
+</script>
+
+</body>
+</html>
